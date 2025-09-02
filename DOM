@@ -1,0 +1,12 @@
+Escribir el codigo en la consola web 
+> document //devuelve toda la estructura de la pagina
+> document.queryselector('html') //selecciona el elemento html
+> document.queryselector('div') //selecciona el primer elemento div
+> document.queryselectorAll('div') //selecciona todos los div
+> document.queryselector('.caja') //selecciona el primero elemento que tenga esa clase
+> document.queryselectorAll('.caja') //selecciona todos los elementos con esa clase
+> document.getElementByClassName('caja') //selecciona un elemento en especifico 
+> document.getElementById('caja') //selecciona todos los elementos con ese ID
+> document.querySelector('#caja1') //selecciona un elemento en especifico por su ID
+
+
